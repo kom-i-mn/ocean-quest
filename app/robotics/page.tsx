@@ -855,9 +855,6 @@ export default async function RoboticsQuestPage() {
           <a className="qrd-link" href="/videos">
             動画で学ぶ海洋産業 →
           </a>
-          <a className="qrd-link" href="/ebooks">
-            eBook（無料DL）→
-          </a>
           <a className="qrd-link" href="/map">
             海の地図（β）→
           </a>

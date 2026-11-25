@@ -11,7 +11,6 @@
 - [企業の方へ](https://ocean-quest.jp/companies): 海洋産業の企業向け採用支援（採用戦略設計、採用ブランディング、スカウト支援、人材紹介など）
 - [動画で学ぶ海洋産業](https://ocean-quest.jp/videos): 海洋産業の仕事・企業を紹介するYouTube動画ライブラリ
 - [note記事](https://ocean-quest.jp/notes): 海洋産業・海のしごとを読み解く記事
-- [eBookライブラリ](https://ocean-quest.jp/ebooks): 海洋産業のキャリア・転職ノウハウ資料（無料ダウンロード）
 - [海の地図（β）](https://ocean-quest.jp/map): 海上保安庁「海しる」公開データによる海流・水族館・港湾・灯台・海底ケーブルの探索マップ
 - [海洋産業ニュース](https://ocean-quest.jp/news): 洋上風力、海底ケーブル、水中ロボティクス、漁業・水産、港湾・海運などの国内外の報道をキーワード・カテゴリーで自動収集するニュースコーナー
 
