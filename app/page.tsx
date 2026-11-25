@@ -54,7 +54,6 @@ const relatedKeywords = [
 
 const contents = [
   { title: "動画", body: "専門家インタビューと業界解説で、海洋産業のリアルを。", href: "/videos", cta: "見る" },
-  { title: "eBook", body: "業界理解・職種理解に役立つ資料を、無料で。", href: "/ebooks", cta: "読む" },
   { title: "note", body: "海洋産業の魅力とキャリアの可能性を、ブログで。", href: "/notes", cta: "読む" },
   { title: "イベント", body: "海洋産業に関わる人と企業が出会える場を、準備中。", href: "/events", cta: "知る" },
   { title: "海の地図（β）", body: "海流・港湾・灯台・海底ケーブルを、地図から探索。", href: "/map", cta: "探す" },

@@ -11,34 +11,50 @@ export const metadata = pageMetadata({
   path: "/companies",
 });
 
-const supportAreas = [
+// 採用活動の6つの段階。段階ごとに「よくあるお悩み」→「できること」→「サービス名」の順で見せる
+// （専門用語だけでは採用が初めての方に伝わらないため、お悩みから選べる形にしている）
+const phases = [
   {
-    title: "採用戦略・職種要件の設計",
-    body: "採用計画、ターゲット人材、職種要件、選考設計などを整理し、海洋産業に必要な人材へ届く採用の土台をつくります。",
+    step: "業界を知る",
+    state: "海洋産業を、キャリアの選択肢として認識する",
+    worry: "そもそも海の仕事が、転職を考える人に知られていない",
+    can: "Ocean Questのメディア（記事・動画・海の地図など）や広報・PRで、海洋産業の仕事を業界の外の方にも分かる言葉で発信し、「海で働く」という選択肢を知っていただくきっかけをつくります。",
+    services: ["Ocean Quest メディア", "広報・PR"],
   },
   {
-    title: "魅力設計・採用ブランディング",
-    body: "事業、技術、働く人、社会的意義、キャリアの可能性を言語化し、候補者に伝わる魅力として整理します。",
+    step: "企業を知る",
+    state: "海洋産業の中に、どのような企業があるのかを知る",
+    worry: "会社名を知られていないので、求人を出しても見つけてもらえない",
+    can: "取材記事やSNSで貴社の取り組みを発信します。あわせて、求人サイトで候補者の方に直接メッセージをお送りし（ダイレクトリクルーティング）、貴社を知っていただく入口を増やします。",
+    services: ["採用広報", "ダイレクトリクルーティング", "SNS運用"],
   },
   {
-    title: "採用サイト・採用広報・コンテンツ企画",
-    body: "魅力設計をもとに、採用サイト、採用記事、動画、音声、イベントなどへ展開し、継続的に候補者へ届く接点をつくります。",
+    step: "魅力を理解する",
+    state: "企業・事業・技術・仕事の魅力を理解する",
+    worry: "技術や事業はすごいのに、専門的すぎて候補者にうまく伝わらない",
+    can: "事業・技術・仕事・働く方々について伺い、他社と比べてどこが強いのか、候補者にとって何が魅力なのかを、専門外の方にも伝わる言葉にまとめます（魅力設計）。",
+    services: ["採用ブランディング", "魅力設計"],
   },
   {
-    title: "専門人材向けスカウト支援",
-    body: "エンジニア、研究開発、事業開発、現場実装、専門職など、海洋産業に関わる人材に向けたスカウト設計・運用を支援します。",
+    step: "興味・関心を持つ",
+    state: "その企業で働くことに興味を持つ",
+    worry: "会社の説明はしているのに、「ここで働いてみたい」と思ってもらえない",
+    can: "まとめた魅力をもとに、会社説明の資料（採用ピッチ資料）や採用記事、採用サイトをつくり、候補者の方が読んで働く姿を思い描ける情報をお届けします。",
+    services: ["採用ピッチ資料", "採用広報", "採用サイト制作"],
   },
   {
-    title: "人材紹介・候補者接点の創出",
-    body: "海洋産業に関心を持つ人材や、隣接領域の経験者との接点づくりを支援します。採用広報やスカウトだけでは出会いにくい候補者との接点を広げます。",
+    step: "応募・転職を検討する",
+    state: "自身の経験を活かせる仕事と出会う",
+    worry: "応募が集まらない。海洋産業の経験者だけでは、必要な人数がそろわない",
+    can: "海洋産業に関心をお持ちの方や、自動車・電機・ITなど他業界で経験を積まれた方の中から、貴社の仕事で経験を生かせる方をご紹介します。スカウトの送付や日程の調整など、採用の実務をお引き受けすることもできます（採用代行）。",
+    services: ["海洋産業特化型人材紹介", "採用代行"],
   },
   {
-    title: "母集団形成・候補者体験の設計",
-    body: "応募前から選考中、内定後まで、候補者が企業や仕事を正しく理解し、前向きに意思決定できる採用体験を設計します。",
-  },
-  {
-    title: "面談・面接トレーニング",
-    body: "現場社員や面接担当者が、候補者に事業や仕事の魅力を伝えられるよう、面談・面接の進め方や伝え方をレクチャーします。",
+    step: "選考・入社する",
+    state: "企業と求職者の双方が納得したうえで入社する",
+    worry: "面接で魅力を伝えきれない。内定をお出ししても辞退されてしまう",
+    can: "面接での伝え方や選考の進め方を一緒に見直し、候補者の方の不安や迷いも伺いながら、企業と候補者の双方が納得したうえで入社を決められるよう支援します。",
+    services: ["海洋産業特化型人材紹介", "採用コンサルティング"],
   },
 ];
 
@@ -85,25 +101,41 @@ export default async function CompaniesPage() {
         </div>
       </section>
 
-      <section className="rd-sec" id="support" aria-label="支援領域">
+      <section className="rd-sec" id="support" aria-label="支援内容">
         <div className="rd-rv">
           <p className="rd-kicker">SUPPORT</p>
           <h2 className="rd-title">
-            届く前に、<em>伝わる設計</em>を。
+            業界の認知拡大から、<em>採用決定まで</em>。
           </h2>
           <p className="rd-lead">
-            海洋産業では、候補者に届く前に「何を担う仕事なのか」「なぜ今面白いのか」が伝わりにくいケースが多くあります。Ocean
-            Questでは、採用の前提となる理解・訴求・接点づくりから支援します。
+            海洋産業における人材不足に対し、採用活動の各段階に応じた支援を提供します。「いま、どこでつまずいているか」に近いお悩みから、必要な支援をお選びください。
           </p>
         </div>
-        <div className="rd-tlist">
-          {supportAreas.map(({ title, body }) => (
-            <div className="rd-tlist-row rd-rv" key={title}>
-              <h3>{title}</h3>
-              <p>{body}</p>
-            </div>
+        <ol className="rd-phase-list">
+          {phases.map(({ step, state, worry, can, services }, i) => (
+            <li className="rd-phase rd-rv" key={step}>
+              <div className="rd-phase-head">
+                <p className="rd-phase-no">{String(i + 1).padStart(2, "0")}</p>
+                <h3>{step}</h3>
+                <p className="rd-phase-state">{state}</p>
+              </div>
+              <div className="rd-phase-body">
+                <p className="rd-phase-label">こんなお悩みのときに</p>
+                <p className="rd-phase-worry">「{worry}」</p>
+                <p className="rd-phase-label">Ocean Questができること</p>
+                <p className="rd-phase-can">{can}</p>
+                <ul className="rd-phase-tags" aria-label="対応するサービス">
+                  {services.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </div>
+            </li>
           ))}
-        </div>
+        </ol>
+        <p className="rd-phase-close rd-rv">
+          人材を獲得するだけでなく、海洋産業に関心を持つ人材の母集団そのものを広げる。
+        </p>
       </section>
 
       <section className="rd-dark-band" aria-label="Ocean Questの特徴">

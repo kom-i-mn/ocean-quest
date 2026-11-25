@@ -6,7 +6,6 @@ const footerColumns = [
     links: [
       { label: "動画", href: "/videos" },
       { label: "note記事", href: "/notes" },
-      { label: "eBook（無料DL）", href: "/ebooks" },
       { label: "イベント", href: "/events" },
       { label: "海の地図（β）", href: "/map" },
       { label: "海洋産業ニュース", href: "/news" },

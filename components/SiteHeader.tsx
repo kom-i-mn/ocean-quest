@@ -3,7 +3,6 @@ import { publishedQuestLinks } from "@/lib/content";
 
 const navigationBefore = [
   { label: "動画", href: "/videos" },
-  { label: "eBook", href: "/ebooks" },
   { label: "note", href: "/notes" },
   { label: "イベント", href: "/events" },
   { label: "海の地図", href: "/map" },
