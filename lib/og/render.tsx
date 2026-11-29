@@ -55,10 +55,10 @@ type OgPageConfig = {
 export const ogPages: Record<OgPageKey, OgPageConfig> = {
   home: {
     variant: "standard",
-    alt: "Ocean Quest | 海洋産業専門の採用・転職・キャリア支援サービス",
+    alt: "Ocean Quest | 海洋産業専門の人材紹介・キャリア支援サービス",
     photo: "images/ocean-quest-hero.jpg",
-    title: ["海洋産業専門の", "採用・転職・キャリア支援サービス"],
-    chips: ["キャリア相談", "3分キャリア診断", "企業の採用支援", "領域別Quest"],
+    title: ["海洋産業専門の", "人材紹介・キャリア支援サービス"],
+    chips: ["キャリア相談", "3分キャリア診断", "企業向け人材紹介", "領域別Quest"],
   },
   videos: {
     variant: "video",
@@ -94,10 +94,10 @@ export const ogPages: Record<OgPageKey, OgPageConfig> = {
   },
   companies: {
     variant: "standard",
-    alt: "企業向け採用支援 | 海洋産業特化の採用パートナー | Ocean Quest",
+    alt: "企業向け人材紹介 | 海洋産業特化の人材紹介 | Ocean Quest",
     photo: "images/backgrounds/container-port.jpg",
     kicker: "FOR COMPANIES",
-    title: ["業界理解を土台にした、", "海洋産業特化の採用支援。"],
+    title: ["業界理解を土台にした、", "海洋産業特化の人材紹介。"],
     chips: ["採用戦略設計", "採用ブランディング", "スカウト", "母集団形成"],
     shade: "strong",
   },

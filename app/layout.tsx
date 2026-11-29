@@ -4,9 +4,9 @@ import { FloatingCta } from "@/components/FloatingCta";
 import "./globals.css";
 import "./redesign.css";
 
-const siteTitle = "Ocean Quest | 海洋産業専門の採用・転職・キャリア支援サービス";
+const siteTitle = "Ocean Quest | 海洋産業専門の人材紹介・キャリア支援サービス";
 const siteDescription =
-  "Ocean Quest（オーシャンクエスト）は、海洋産業に特化した採用・転職・キャリア支援サービスです。造船・洋上風力・海洋ロボット（水中ロボティクス）・港湾・海運・海底資源など9領域を対象に、海洋業界への転職相談、キャリア診断、企業の採用支援まで、海に関わる人と企業をつなぎます。";
+  "Ocean Quest（オーシャンクエスト）は、海洋産業に特化した人材紹介・キャリア支援サービスです。造船・洋上風力・海洋ロボット（水中ロボティクス）・港湾・海運・海底資源など9領域を対象に、海洋業界への転職相談、キャリア診断、企業への人材紹介まで、海に関わる人と企業をつなぎます。";
 
 const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://ocean-quest.jp";
 

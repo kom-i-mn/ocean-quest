@@ -7,7 +7,7 @@ import { fetchMicroCmsPageHero } from "@/lib/microcms";
 
 // microCMS(slug="top")未設定時に使う初期文言。CMS側を消してもトップが壊れないようにする
 const topHeroFallback = {
-  kicker: "OCEAN QUEST — 海洋産業のキャリア・採用支援",
+  kicker: "OCEAN QUEST — 海洋産業特化の人材紹介",
   heading: "日本の国土は、世界61位。\n深海の海水量は、世界【1位】。",
   lead: "海に眠っているのは資源だけじゃない。\nこのポテンシャルも。あなたのキャリアも。",
   sectionKicker: "日本は、深海で【世界一】の国だ。",
@@ -251,10 +251,10 @@ export default async function Home() {
             <div>
               <h3>海洋人材を、採用したい。</h3>
               <p className="rd-d">
-                専門人材の採用支援から採用広報まで。採用計画が固まっていない段階からご相談いただけます。
+                海洋産業に特化した人材紹介で、貴社の仕事に経験を生かせる方をご紹介します。採用計画が固まっていない段階からご相談いただけます。
               </p>
             </div>
-            <span className="rd-link">採用相談へ</span>
+            <span className="rd-link">人材紹介へ</span>
           </a>
         </div>
       </section>
@@ -264,11 +264,11 @@ export default async function Home() {
         <div className="rd-rv">
           <p className="rd-kicker">WHY OCEAN QUEST</p>
           <h2 className="rd-title">
-            求人票だけでは、<em>伝わらないから</em>。
+            世界に誇る日本の産業を、<em>海洋からもう一度</em>。
           </h2>
           <p className="rd-lead">
-            Ocean
-            Questは、海洋業界を目指す人と、海洋人材を採用したい企業をつなぐ、海洋産業特化のキャリア支援・採用支援サービスです。研究開発から現場実装、事業開発まで——海の仕事が社会のどこにつながっているのかを言語化し、コンテンツとして届けながら、人と企業が自然に出会える状態をつくります。
+            海の仕事は、エネルギー・物流・食料など、日本の産業を支えています。洋上風力や水中ロボティクス、造船、養殖のように、これから人が必要になる領域も広がっています。けれど、求人を掲載するだけでは、また海洋の仕事を深く知らないまま言葉を重ねても、その仕事の面白さや社会とのつながりは伝わりきりません。Ocean
+            Questは、海洋産業に特化した人材紹介サービスです。展示会や研究・開発の現場に足を運び、企業の事業と仕事を深く理解しているからこそ、他業界で経験を積んだ方にも、海の仕事の面白さを具体的な言葉でお伝えできます。一人でも多くの方が、海で働く選択肢を持てるようにします。
           </p>
         </div>
         <div className="rd-about-grid">
@@ -285,13 +285,13 @@ export default async function Home() {
             <h3>
               海洋産業に特化した、
               <br />
-              人材・採用支援の入口をつくる。
+              人材紹介の入口をつくる。
             </h3>
             <p>
-              海洋業界に特化して、採用支援、キャリア支援、業界理解の発信までを一体で行うサービスは、日本ではまだ存在していません。世界6位の海を持つ国なのに、その海の仕事への入口がない——このサイトは、そのギャップから生まれました。
+              世界6位の海を持つ国なのに、その海の仕事への入口は、まだ限られています——このサイトは、そのギャップから生まれました。
             </p>
             <p>
-              だからこそ私は、海洋産業について日本で最も深く理解する採用コンサルタント・キャリアカウンセラーでありたいと考えています。企業の採用課題と、個人のキャリアの可能性、その両方に向き合いながら、海洋業界に関わる人を増やしていきます。
+              だからこそ私は、海洋産業について日本で最も深く理解する人材紹介のパートナーでありたいと考えています。企業が求める人材と、個人のキャリアの可能性、その両方に向き合いながら、海洋産業に関わる人を増やしていきます。
             </p>
             <p className="rd-strong-line">海のしごとの面白さを、キャリアの選択肢に。</p>
           </div>
@@ -392,27 +392,27 @@ export default async function Home() {
             <h2>
               海洋産業の採用を、
               <br />
-              「伝える」ところから設計する。
+              人材紹介で支える。
             </h2>
             <p className="rd-lead-w">
-              専門性の高い職種ほど、求人票だけでは魅力が届きません。海洋産業ならではの文脈をふまえて、採用を設計します。求人票を作る前の段階から、ご相談ください。
+              海洋産業で働いた経験のある方は限られています。海洋の経験者に加え、他業界で経験を積まれた方の中から、貴社の仕事に経験を生かせる方をご紹介します。求人票を作る前の段階から、ご相談ください。
             </p>
             <a className="rd-btn rd-btn-primary" href="/companies">
-              採用について相談する
+              人材紹介について見る
             </a>
           </div>
           <div className="rd-support-list rd-rv">
             <div>
-              <span className="rd-sno">01</span>採用戦略・職種要件の設計
+              <span className="rd-sno">01</span>求人と事業を伺う
             </div>
             <div>
-              <span className="rd-sno">02</span>採用サイト・採用広報・コンテンツ企画
+              <span className="rd-sno">02</span>求める経験を整理する
             </div>
             <div>
-              <span className="rd-sno">03</span>専門人材向けスカウト支援
+              <span className="rd-sno">03</span>候補者を探し、ご紹介する
             </div>
             <div>
-              <span className="rd-sno">04</span>母集団形成・候補者体験の設計
+              <span className="rd-sno">04</span>入社まで、双方に伴走する
             </div>
           </div>
         </div>
@@ -480,7 +480,7 @@ export default async function Home() {
               キャリア相談をする
             </a>
             <a className="rd-btn rd-btn-ghost" href="/companies">
-              採用について相談する
+              人材紹介について相談する
             </a>
           </div>
         </div>

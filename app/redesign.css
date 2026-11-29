@@ -540,36 +540,30 @@
   .rd-sub-hero { padding-top: 120px; }
 }
 
-/* ---------- 企業様へ：採用の6段階（お悩み→できること→サービス）2026-11-25 ---------- */
-.rd-phase-list { list-style: none; margin: 9vh 0 0; padding: 0; }
-.rd-phase {
-  display: grid; grid-template-columns: 1fr 1.5fr; gap: 4vw; align-items: start;
-  padding: 46px 6px; border-bottom: 1px solid rgba(20, 24, 28, 0.14);
-}
-.rd-phase:first-child { border-top: 1px solid rgba(20, 24, 28, 0.14); }
-.rd-phase-no { font-family: var(--rd-serif); font-size: 13px; letter-spacing: 0.3em; color: var(--rd-orange); margin: 0 0 10px; }
-.rd-phase-head h3 {
-  font-family: var(--rd-serif); font-weight: 500; margin: 0;
-  font-size: clamp(18px, 2.2vw, 27px); letter-spacing: 0.1em; line-height: 1.6;
-}
-.rd-phase-state { font-size: 13.5px; color: var(--rd-ink-faint); line-height: 1.9; margin: 10px 0 0; }
-.rd-phase-label { font-size: 11px; letter-spacing: 0.2em; color: var(--rd-ink-faint); margin: 0 0 6px; }
-.rd-phase-worry {
-  font-family: var(--rd-serif); font-weight: 500; font-size: clamp(15px, 1.5vw, 18px);
-  color: var(--rd-ink); line-height: 1.9; margin: 0 0 26px;
-  padding-left: 14px; border-left: 2px solid var(--rd-orange);
-}
-.rd-phase-can { font-size: 14px; color: var(--rd-ink-soft); line-height: 2.1; margin: 0; }
 .rd-phase-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 0; padding: 0; }
 .rd-phase-tags li {
   font-size: 12px; letter-spacing: 0.06em; color: var(--rd-ink);
   border: 1px solid rgba(20, 24, 28, 0.22); padding: 5px 12px;
 }
-.rd-phase-close {
-  font-family: var(--rd-serif); font-weight: 500; text-align: center;
-  font-size: clamp(16px, 1.8vw, 21px); letter-spacing: 0.08em; line-height: 1.9;
-  margin: 10vh auto 0; max-width: 760px;
+/* ---------- 企業様へ：人材紹介を支える取り組み（目立たせない小さめの3列）2026-11-30 ---------- */
+.rd-approach { padding-top: 14vh; padding-bottom: 14vh; }
+.rd-approach-title {
+  font-family: var(--rd-serif); font-weight: 500; margin: 0;
+  font-size: clamp(17px, 1.7vw, 21px); letter-spacing: 0.08em; line-height: 1.8;
 }
+.rd-approach-lead { font-size: 13.5px; color: var(--rd-ink-soft); line-height: 2.1; margin: 18px 0 0; max-width: 46em; }
+.rd-approach-list {
+  list-style: none; margin: 6vh 0 0; padding: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 3vw;
+}
+.rd-approach-list > li { border-top: 1px solid rgba(20, 24, 28, 0.16); padding-top: 22px; }
+.rd-approach-no { font-family: var(--rd-serif); font-size: 11px; letter-spacing: 0.3em; color: var(--rd-orange); margin: 0 0 8px; }
+.rd-approach-list h3 { font-family: var(--rd-serif); font-weight: 500; font-size: 16px; letter-spacing: 0.1em; margin: 0; }
+.rd-approach-list p { font-size: 13px; color: var(--rd-ink-soft); line-height: 2; margin: 10px 0 0; }
+.rd-approach-list .rd-phase-tags { margin-top: 14px; }
+.rd-approach-list .rd-phase-tags li { font-size: 11px; padding: 3px 10px; }
+.rd-stat-row-1 { grid-template-columns: 1fr; max-width: 52em; }
+.rd-stat-row-1 .rd-n { font-size: 14px; color: rgba(255, 255, 255, 0.62); }
 @media (max-width: 860px) {
-  .rd-phase { grid-template-columns: 1fr; gap: 18px; padding: 36px 0; }
+  .rd-approach-list { grid-template-columns: 1fr; }
 }

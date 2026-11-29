@@ -5,70 +5,58 @@ import { pageMetadata } from "@/lib/seo";
 import { fetchMicroCmsPageHero } from "@/lib/microcms";
 
 export const metadata = pageMetadata({
-  title: "企業向け採用支援 | 海洋産業特化の採用パートナー | Ocean Quest",
+  title: "企業向け人材紹介 | 海洋産業特化の人材紹介 | Ocean Quest",
   description:
-    "海洋産業に特化した採用支援。採用戦略設計、採用ブランディング、専門人材スカウト、母集団形成まで、業界理解を土台に採用を設計します。",
+    "海洋産業に特化した人材紹介。水中ロボティクス・洋上風力・造船・養殖などの企業に、海洋の経験者に加え、他業界で経験を積まれた方もご紹介します。",
   path: "/companies",
 });
 
-// 採用活動の6つの段階。段階ごとに「よくあるお悩み」→「できること」→「サービス名」の順で見せる
-// （専門用語だけでは採用が初めての方に伝わらないため、お悩みから選べる形にしている）
-const phases = [
+// 2026-11-30 人材紹介を主役に組み替え（ミネナホさん判断）。
+// 業界を知る・企業を知る・魅力を理解する（旧6段階の前半）は、人材紹介を支える取り組みとして下に小さく残す。
+
+// 人材紹介の流れ
+const flow = [
+  {
+    title: "求人と事業を伺う",
+    body: "募集の背景、仕事の中身、配属先のチーム、事業のこれからを伺います。求人票に書かれていないことまで理解したうえで、候補者の方にお伝えします。",
+  },
+  {
+    title: "求める経験を整理する",
+    body: "海洋の経験がなければ難しい部分と、自動車・電機・プラント・ITなど他業界の経験で生かせる部分を分けて整理し、探す範囲を広げます。",
+  },
+  {
+    title: "候補者を探し、ご紹介する",
+    body: "海洋産業に関心をお持ちの方や、他業界で経験を積まれた方に、貴社の仕事の面白さをお伝えしたうえでご紹介します。",
+  },
+  {
+    title: "入社まで、双方に伴走する",
+    body: "面接日程の調整から条件のすり合わせまでを担当し、候補者の方の不安や迷いも伺いながら、双方が納得したうえで入社を決められるよう支えます。",
+  },
+];
+
+// 人材紹介を支える取り組み（旧6段階の 01〜03）
+const approaches = [
   {
     step: "業界を知る",
-    state: "海洋産業を、キャリアの選択肢として認識する",
-    worry: "そもそも海の仕事が、転職を考える人に知られていない",
-    can: "Ocean Questのメディア（記事・動画・海の地図など）や広報・PRで、海洋産業の仕事を業界の外の方にも分かる言葉で発信し、「海で働く」という選択肢を知っていただくきっかけをつくります。",
+    body: "記事・動画・海の地図などのメディアや広報・PRで、海の仕事を業界の外の方にも分かる言葉で発信しています。",
     services: ["Ocean Quest メディア", "広報・PR"],
   },
   {
     step: "企業を知る",
-    state: "海洋産業の中に、どのような企業があるのかを知る",
-    worry: "会社名を知られていないので、求人を出しても見つけてもらえない",
-    can: "取材記事やSNSで貴社の取り組みを発信します。あわせて、求人サイトで候補者の方に直接メッセージをお送りし（ダイレクトリクルーティング）、貴社を知っていただく入口を増やします。",
-    services: ["採用広報", "ダイレクトリクルーティング", "SNS運用"],
+    body: "取材記事やSNSで、貴社の取り組みを発信します。会社名を知っていただく入口を増やします。",
+    services: ["採用広報", "SNS運用"],
   },
   {
     step: "魅力を理解する",
-    state: "企業・事業・技術・仕事の魅力を理解する",
-    worry: "技術や事業はすごいのに、専門的すぎて候補者にうまく伝わらない",
-    can: "事業・技術・仕事・働く方々について伺い、他社と比べてどこが強いのか、候補者にとって何が魅力なのかを、専門外の方にも伝わる言葉にまとめます（魅力設計）。",
+    body: "事業・技術・仕事について伺い、候補者にとって何が魅力なのかを、専門外の方にも伝わる言葉にまとめます。",
     services: ["採用ブランディング", "魅力設計"],
   },
-  {
-    step: "興味・関心を持つ",
-    state: "その企業で働くことに興味を持つ",
-    worry: "会社の説明はしているのに、「ここで働いてみたい」と思ってもらえない",
-    can: "まとめた魅力をもとに、会社説明の資料（採用ピッチ資料）や採用記事、採用サイトをつくり、候補者の方が読んで働く姿を思い描ける情報をお届けします。",
-    services: ["採用ピッチ資料", "採用広報", "採用サイト制作"],
-  },
-  {
-    step: "応募・転職を検討する",
-    state: "自身の経験を活かせる仕事と出会う",
-    worry: "応募が集まらない。海洋産業の経験者だけでは、必要な人数がそろわない",
-    can: "海洋産業に関心をお持ちの方や、自動車・電機・ITなど他業界で経験を積まれた方の中から、貴社の仕事で経験を生かせる方をご紹介します。スカウトの送付や日程の調整など、採用の実務をお引き受けすることもできます（採用代行）。",
-    services: ["海洋産業特化型人材紹介", "採用代行"],
-  },
-  {
-    step: "選考・入社する",
-    state: "企業と求職者の双方が納得したうえで入社する",
-    worry: "面接で魅力を伝えきれない。内定をお出ししても辞退されてしまう",
-    can: "面接での伝え方や選考の進め方を一緒に見直し、候補者の方の不安や迷いも伺いながら、企業と候補者の双方が納得したうえで入社を決められるよう支援します。",
-    services: ["海洋産業特化型人材紹介", "採用コンサルティング"],
-  },
-];
-
-const process = [
-  "採用課題と事業フェーズのヒアリング",
-  "職種・候補者・競合採用市場の整理",
-  "スカウト文面、採用広報、コンテンツ導線の設計",
-  "実行支援と週次改善",
 ];
 
 const defaultHero = {
-  kicker: "FOR COMPANIES — 企業向け採用支援",
-  heading: "海洋産業の採用を、\n専門理解から設計する。",
-  lead: "技術や事業の魅力が伝わりにくい海洋産業だからこそ、候補者に届く言葉と接点設計が重要です。採用ブランディング、スカウト、母集団形成、コンテンツ企画まで支援します。",
+  kicker: "FOR COMPANIES — 海洋産業特化の人材紹介",
+  heading: "求める人材に、\n直接お会いいただくために。",
+  lead: "Ocean Questは、海洋産業に特化した人材紹介サービスです。貴社の事業と仕事を理解したうえで、その経験を生かせる方を探し、ご紹介します。",
 };
 
 export default async function CompaniesPage() {
@@ -95,99 +83,79 @@ export default async function CompaniesPage() {
           <p className="rd-lead-w rd-rv rd-rv-slow">{hero.lead}</p>
           <div className="rd-final-ctas rd-rv" style={{ justifyContent: "flex-start", marginTop: 44 }}>
             <a className="rd-btn rd-btn-primary" href="/contact">
-              採用支援を相談する
+              人材紹介について相談する
             </a>
           </div>
         </div>
       </section>
 
-      <section className="rd-sec" id="support" aria-label="支援内容">
+      <section className="rd-sec" id="service" aria-label="人材紹介の流れ">
         <div className="rd-rv">
-          <p className="rd-kicker">SUPPORT</p>
+          <p className="rd-kicker">SERVICE</p>
           <h2 className="rd-title">
-            業界の認知拡大から、<em>採用決定まで</em>。
+            海洋産業特化の、<em>人材紹介</em>。
           </h2>
           <p className="rd-lead">
-            海洋産業における人材不足に対し、採用活動の各段階に応じた支援を提供します。「いま、どこでつまずいているか」に近いお悩みから、必要な支援をお選びください。
+            採用したい方に、直接お会いいただくことが目的です。求人と事業を深く理解したうえで候補者を探し、入社までを担当します。
           </p>
         </div>
-        <ol className="rd-phase-list">
-          {phases.map(({ step, state, worry, can, services }, i) => (
-            <li className="rd-phase rd-rv" key={step}>
-              <div className="rd-phase-head">
-                <p className="rd-phase-no">{String(i + 1).padStart(2, "0")}</p>
-                <h3>{step}</h3>
-                <p className="rd-phase-state">{state}</p>
-              </div>
-              <div className="rd-phase-body">
-                <p className="rd-phase-label">こんなお悩みのときに</p>
-                <p className="rd-phase-worry">「{worry}」</p>
-                <p className="rd-phase-label">Ocean Questができること</p>
-                <p className="rd-phase-can">{can}</p>
-                <ul className="rd-phase-tags" aria-label="対応するサービス">
-                  {services.map((s) => (
-                    <li key={s}>{s}</li>
-                  ))}
-                </ul>
-              </div>
-            </li>
+        <div className="rd-tlist">
+          {flow.map(({ title, body }) => (
+            <div className="rd-tlist-row rd-rv" key={title}>
+              <h3>{title}</h3>
+              <p>{body}</p>
+            </div>
           ))}
-        </ol>
-        <p className="rd-phase-close rd-rv">
-          人材を獲得するだけでなく、海洋産業に関心を持つ人材の母集団そのものを広げる。
-        </p>
+        </div>
       </section>
 
-      <section className="rd-dark-band" aria-label="Ocean Questの特徴">
+      <section className="rd-dark-band" aria-label="他業界の経験を生かす">
         <div className="rd-dark-band-inner">
           <div className="rd-rv">
             <p className="rd-kicker">WHY OCEAN QUEST</p>
             <h2 className="rd-title">
-              採用支援とメディアを、<em>分けずに設計する</em>。
+              海洋の経験者だけでは、<em>人がそろわない</em>。
             </h2>
             <p className="rd-lead" style={{ color: "rgba(255,255,255,0.62)" }}>
-              採用市場にまだ十分な認知がない領域では、求人票やスカウトだけでは候補者に届きません。Ocean
-              Questは、業界理解のコンテンツ、企業の魅力発信、候補者への接点づくりを同時に組み立てます。
+              海の仕事は、エネルギー・物流・食料など、日本の産業を支えています。洋上風力や水中ロボティクスのように、これから人が必要になる領域も広がっています。一方で、海洋産業で働いた経験のある方は限られています。だからこそ、他業界で経験を積まれた方に、海の仕事の面白さを知っていただくことから始めます。
             </p>
           </div>
-          <div className="rd-stat-row">
+          <div className="rd-stat-row rd-stat-row-1">
             <div className="rd-stat rd-rv">
               <p className="rd-v" style={{ fontSize: "clamp(26px, 3vw, 44px)" }}>
-                採用ブランディング設計
+                今こそ、他業界の経験を、海の仕事に活かす。
               </p>
-              <p className="rd-n">魅力の言語化から、候補者に届く発信まで。</p>
-            </div>
-            <div className="rd-stat rd-rv">
-              <p className="rd-v" style={{ fontSize: "clamp(26px, 3vw, 44px)" }}>
-                海洋産業特化の訴求整理
+              <p className="rd-n">
+                水中ロボティクス・洋上風力・造船・養殖の462社が公開している求人を、Ocean
+                Questが2026年11月に調べました。応募の要件まで確かめられた242件のうち、237件は海洋の経験がなくても応募できる求人でした。海の仕事は、他業界で経験を積んだ方にも開かれています。自動車・電機・ITなどで培われた経験が、海の仕事でどう活きるのかを、候補者の方に具体的にお伝えします。
               </p>
-              <p className="rd-n">業界文脈を踏まえた、伝わる訴求へ。</p>
-            </div>
-            <div className="rd-stat rd-rv">
-              <p className="rd-v" style={{ fontSize: "clamp(26px, 3vw, 44px)" }}>
-                スカウト改善と母集団形成
-              </p>
-              <p className="rd-n">週次の改善サイクルで、出会いを増やす。</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="rd-sec" aria-label="相談後の進め方">
+      <section className="rd-sec rd-approach" aria-label="採用を成功させるための取り組み">
         <div className="rd-rv">
-          <p className="rd-kicker">PROCESS</p>
-          <h2 className="rd-title">
-            相談後の、<em>進め方</em>。
-          </h2>
+          <p className="rd-kicker">APPROACH</p>
+          <h2 className="rd-approach-title">採用を成功させるために、あわせて行っていること</h2>
+          <p className="rd-approach-lead">
+            求職者が限られる中で、まず「海が面白い」「この企業が面白い」と感じていただくことが、ご紹介の土台になります。人材紹介とあわせて、次の取り組みも行っています。
+          </p>
         </div>
-        <div className="rd-tlist">
-          {process.map((item) => (
-            <div className="rd-tlist-row rd-rv" key={item}>
-              <h3>{item}</h3>
-              <p />
-            </div>
+        <ol className="rd-approach-list">
+          {approaches.map(({ step, body, services }, i) => (
+            <li className="rd-rv" key={step}>
+              <p className="rd-approach-no">{String(i + 1).padStart(2, "0")}</p>
+              <h3>{step}</h3>
+              <p>{body}</p>
+              <ul className="rd-phase-tags" aria-label="対応するサービス">
+                {services.map((s) => (
+                  <li key={s}>{s}</li>
+                ))}
+              </ul>
+            </li>
           ))}
-        </div>
+        </ol>
       </section>
 
       <section className="rd-final rd-sub-final">
@@ -199,11 +167,11 @@ export default async function CompaniesPage() {
             相談できます。
           </h2>
           <p className="rd-final-sub rd-rv rd-rv-slow">
-            採用計画が固まっていない段階でも大丈夫です。現状の整理から、一緒に。
+            採用計画が固まっていない段階でも大丈夫です。どのような方を探すかの整理から、一緒に進めます。
           </p>
           <div className="rd-final-ctas rd-rv">
             <a className="rd-btn rd-btn-primary" href="/contact">
-              採用について無料相談する
+              人材紹介について相談する
             </a>
             <a className="rd-btn rd-btn-ghost" href="/notes">
               発信コンテンツを見る
