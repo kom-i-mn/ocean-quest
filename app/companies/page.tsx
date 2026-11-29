@@ -113,9 +113,6 @@ export default async function CompaniesPage() {
         <div className="rd-dark-band-inner">
           <div className="rd-rv">
             <p className="rd-kicker">WHY OCEAN QUEST</p>
-            <h2 className="rd-title">
-              海洋の経験者だけでは、<em>人がそろわない</em>。
-            </h2>
             <p className="rd-lead" style={{ color: "rgba(255,255,255,0.62)" }}>
               海の仕事は、エネルギー・物流・食料など、日本の産業を支えています。洋上風力や水中ロボティクスのように、これから人が必要になる領域も広がっています。一方で、海洋産業で働いた経験のある方は限られています。だからこそ、他業界で経験を積まれた方に、海の仕事の面白さを知っていただくことから始めます。
             </p>
