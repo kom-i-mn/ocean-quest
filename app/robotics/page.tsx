@@ -975,7 +975,7 @@ export default async function RoboticsQuestPage() {
               制御・組込み・機械設計などの希少人材採用を、「隣接業界の経験を武器に変える」発想で設計します。採用戦略からスカウト・広報まで。
             </p>
             <a className="qrd-btn qrd-btn-ghost" href="/companies">
-              企業向け採用支援を見る
+              企業向け人材紹介を見る
               <ArrowRight size={16} />
             </a>
           </article>

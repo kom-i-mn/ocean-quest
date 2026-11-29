@@ -40,7 +40,7 @@ export function SiteFooter() {
           />
           <span className="site-footer-company">株式会社ポテンシャライト</span>
           <p>
-            Ocean Quest（オーシャンクエスト）は、海洋産業に特化した人材支援・採用支援サービス。
+            Ocean Quest（オーシャンクエスト）は、海洋産業に特化した人材紹介サービス。
             <br />
             海のしごとの面白さを、キャリアの選択肢に。
           </p>

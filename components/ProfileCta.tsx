@@ -28,7 +28,7 @@ export function ProfileCta({
       <div className="profile-cta-copy">
         <p className="section-kicker">Founder</p>
         <p>
-          運営者のミネナホです。2022年からポテンシャライトで30社以上の採用支援に携わり、海洋産業特化のキャリア・採用支援を行っています。
+          運営者のミネナホです。2022年からポテンシャライトで30社以上の採用支援に携わり、海洋産業特化の人材紹介を行っています。
           noteでは業界解説のほか、マンガから組織やキャリアを読み解く「マンガ×組織論」も書いています。
         </p>
         <div className="profile-cta-points">
