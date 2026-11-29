@@ -209,3 +209,4 @@
 - 2026-07-09 OGPをページ個別化（lib/og/render.tsx に7種テンプレート集約・pageMetadata()でog:title個別化・public/images/ogp/ 差し替え規約・interview/news将来テンプレート）。
 - 2026-07-09 OGPルール追加（写真だけのプレビュー禁止→ロゴ+タグライン合成。app/opengraph-image.tsx）。
 - 2026-07-08 初版。/robotics構築時のユーザーFBを全て反映（余白リズム・背景オーバーレイ禁止・「武器になる」語彙・6カード化・企業リンク・深度チャート・AUVヒーロー・領域別Questドロップダウン・原器/横展開方針）。
+- 2026-11-30: サイトを人材紹介に振り切り。/companies を「人材紹介の流れ（rd-tlist）→ 墨帯（rd-stat-row-1）→ 小さな3列の取り組み（rd-approach）」に組み替え、旧6段階（rd-phase-*）のCSSを削除（タグの .rd-phase-tags のみ流用）。トップWHYの見出しを「世界に誇る日本の産業を、海洋からもう一度。」に変更
