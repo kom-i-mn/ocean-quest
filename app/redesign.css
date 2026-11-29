@@ -562,7 +562,8 @@
 .rd-approach-list p { font-size: 13px; color: var(--rd-ink-soft); line-height: 2; margin: 10px 0 0; }
 .rd-approach-list .rd-phase-tags { margin-top: 14px; }
 .rd-approach-list .rd-phase-tags li { font-size: 11px; padding: 3px 10px; }
-.rd-stat-row-2 { grid-template-columns: 1fr 1.4fr; }
+.rd-stat-row-1 { grid-template-columns: 1fr; max-width: 52em; }
+.rd-stat-row-1 .rd-n { font-size: 14px; color: rgba(255, 255, 255, 0.62); }
 @media (max-width: 860px) {
-  .rd-approach-list, .rd-stat-row-2 { grid-template-columns: 1fr; }
+  .rd-approach-list { grid-template-columns: 1fr; }
 }
